@@ -1,5 +1,7 @@
 # Readaroo
 
+> **© 2026 Hitha Kishore. All rights reserved.** Shared for portfolio viewing only. No copying, reuse or derivative work without written permission. See [LICENSE](LICENSE).
+
 **Never wait for the next book, and never read alone.**
 
 Readaroo is a family library app prototype. When a book your kid wants is on hold, it finds similar books you can borrow from your libraries tonight. It keeps one holds list across every library card in the family, lets parents set age bands and approve exceptions, and sends a weekly family reading digest. Libraries can fund instant borrows for series continuations, metered through Stripe in test mode, with a hard daily and monthly cap that is never exceeded.
@@ -396,4 +398,4 @@ Full list: [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md).
 
 ## License
 
-[Apache 2.0](LICENSE)
+© 2026 Hitha Kishore. All rights reserved. This repository is shared for portfolio viewing only; no permission is granted to copy, modify, distribute or use it without written consent. See [LICENSE](LICENSE). Versions published before December 7, 2026 were released under Apache 2.0.
